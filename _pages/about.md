@@ -22,7 +22,7 @@ researching in wireless communications and signal processing.
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ASICON 2023</div><img src='images/500x300.png' alt="ASICON 2023 Summary" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ASICON 2023</div><img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Low-Complexity GAI-BP Detection for MIMO Systems with Threshold-Updating Strategy](https://ieeexplore.ieee.org/document/10395977)
@@ -31,19 +31,23 @@ researching in wireless communications and signal processing.
 
 *2023 15th IEEE International Conference on ASIC*
 
-<p>(Oral Presentation, <span style="color: red">Excellent Student paper Award</span>)</p>
+<p>
+(Oral Presentation, <span style="color: red">Excellent Student paper Award</span>)</p>
 
 [[IEEE Xplore](https://ieeexplore.ieee.org/document/10395977)]
-[[PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10395977)]
+[[PDF](/papers/TU-GAI-BP_asicon23.pdf)]
 [[DOI](https://doi.org/10.1109/ASICON58565.2023.10395977)]
 
-- Highlight 1.
-- Highlight 2.
+> The proposed TU-GAI-BP detector incorporating a threshold-updating strategy and layered architecture, achieving substantial complexity reductions while preserving high MIMO system performance.
 </div>
 </div>
 
 # 🎖 Honors and Awards
-- *2024.06*, Outstanding Graduate of Southeast University (Top 5%)
+- *2024.06*, **Provincial Outstanding Undergraduate Thesis Award**, Jiangsu (Top 0.5%)
+- *2024.04*, **IEEE CASS 2023–2024 Student Design Competition 3rd Prize Winner in Region 10** (Asia-Pacific)
+- *2023.10*, **Outstanding Student Leader Award** of Southeast University (Top 0.4%)
+- *2023.10*, 2023 15th IEEE International Conference on ASIC (ASICON '23) **Excellent Student Paper Award**
+- *2022 & 2023*, **National Scholarship for Undergraduate Students** (awarded to the top 0.2% of students nationwide)
 
 <!-- # 🔥 News
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
