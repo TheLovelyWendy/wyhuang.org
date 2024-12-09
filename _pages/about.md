@@ -17,8 +17,15 @@ researching in wireless communications and signal processing.
 # 📖 Education
 - *2024.09 — now*, PhD Student in Information and Communication Engineering, **Southeast University**, China
 - *2020.09 — 2024.06*, Bachelor of Engineering (with honors) in Information Engineering, **Southeast University**, China
-  - Outstanding Graduate of Southeast University
-  - Thesis: *Ultra-Reliable Detection and Decoding for B5G/6G Cell-Free Massive MIMO* (in Chinese)
+  - **Selected Courses**: Signals and Systems, Digital Signal Processing, CAD of Integrated Circuits, Digital Circuit and System, Electromagnetic Fields and Waves, Digital Communication, Communication Electronic Circuits, etc.
+  - **Outstanding Graduate of Southeast University**
+  - **Thesis**: *Ultra-Reliable Detection and Decoding for B5G/6G Cell-Free Massive MIMO* (in Chinese)
+
+# 🔬 Research
+- Heuristic Joint Detection and Decoding Optimization for MIMO-NBLDPC Systems
+- Low-Complexity MIMO Detection Design
+- 5G/6G Baseband Algorithm Research and Implementation 
+- Joint Algorithm Research for MU-MIMO-OFDM Systems
 
 # 📝 Publications 
 
@@ -46,9 +53,22 @@ researching in wireless communications and signal processing.
 - *2024.06*, **Provincial Outstanding Undergraduate Thesis Award**, Jiangsu (Top 0.5%)
 - *2024.04*, **IEEE CASS 2023–2024 Student Design Competition 3rd Prize Winner in Region 10** (Asia-Pacific)
 - *2023.10*, **Outstanding Student Leader Award** of Southeast University (Top 0.4%)
-- *2023.10*, 2023 15th IEEE International Conference on ASIC (ASICON '23) **Excellent Student Paper Award**
+- *2023.10*, *2023 15th IEEE International Conference on ASIC (ASICON ’23)* **Excellent Student Paper Award**
 - *2022 & 2023*, **National Scholarship for Undergraduate Students** (awarded to the top 0.2% of students nationwide)
+
+# 📚 Skills
+- **Programming**: C++ ([Armadillo](https://arma.sourceforge.net/)), Python ([PyTorch](https://pytorch.org/), [TensorFlow](https://www.tensorflow.org/)), MATLAB, Verilog (Vivado), LaTeX, etc.
+- **Research**: wireless communications, signal processing, machine Learning for communications, etc.
+- **Language**: English (fluent), Chinese (native)
+
+# 💼 Services
+- *2024.09 — Present*, **Teaching Assistant** for *Mobile Communication Integrated Circuit Seminar*, Southeast University
+- *2023.12*, **Reviewer** for *IEEE International Symposium on Circuits and Systems (ISCAS)*
 
 <!-- # 🔥 News
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
+
+<!-- footer -->
+---
+<p style="text-align: center; font-size: small; margin-bottom: 1rem">©️ 2024 Wenyu Huang</p>
