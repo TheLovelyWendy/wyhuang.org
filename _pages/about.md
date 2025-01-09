@@ -71,4 +71,4 @@ researching in wireless communications and signal processing.
 
 <!-- footer -->
 ---
-<p style="text-align: center; font-size: small; margin-bottom: 1rem">©️ 2024 Wenyu Huang</p>
+<p style="text-align: center; font-size: small; margin-bottom: 1rem">©️ 2024—2025 Wenyu Huang</p>
