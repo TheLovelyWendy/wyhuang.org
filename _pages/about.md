@@ -50,11 +50,7 @@ researching in wireless communications and signal processing.
 </div>
 
 # 🎖 Honors and Awards
-- *2024.06*, **Provincial Outstanding Undergraduate Thesis Award**, Jiangsu (Top 0.5%)
-- *2024.04*, **IEEE CASS 2023–2024 Student Design Competition 3rd Prize Winner in Region 10** (Asia-Pacific)
-- *2023.10*, **Outstanding Student Leader Award** of Southeast University (Top 0.4%)
 - *2023.10*, *2023 15th IEEE International Conference on ASIC (ASICON ’23)* **Excellent Student Paper Award**
-- *2022 & 2023*, **National Scholarship for Undergraduate Students** (awarded to the top 0.2% of students nationwide)
 
 # 📚 Skills
 - **Programming**: C++ ([Armadillo](https://arma.sourceforge.net/)), Python ([PyTorch](https://pytorch.org/), [TensorFlow](https://www.tensorflow.org/)), MATLAB, Verilog (Vivado), LaTeX, etc.
