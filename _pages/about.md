@@ -83,7 +83,7 @@ SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Deco
 - **Language**: English (fluent), Chinese (native)
 
 # 🔥 News
-- *2024.04*: &nbsp;🎉🎉 The paper entitled "SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding" is accepted by **IEEE Communications Letters (CL)**.
+- *2025.04*: &nbsp;🎉🎉 The paper entitled "SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding" is accepted by **IEEE Communications Letters (CL)**.
 
 <!-- footer -->
 ---
