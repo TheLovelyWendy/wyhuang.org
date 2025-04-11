@@ -33,7 +33,7 @@ researching in wireless communications and signal processing.
   <div class='paper-box-image'>
     <div>
       <div class="badge">CL 2025</div>
-      <img src='images/cl25.jpg' alt="CL 2025 Summary" width="100%">
+      <img src='images/cl25.png' alt="CL 2025 Summary" width="100%">
     </div>
   </div>
   <div class='paper-box-text' markdown="1">
