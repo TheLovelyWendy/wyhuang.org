@@ -57,13 +57,8 @@ researching in wireless communications and signal processing.
 - **Research**: wireless communications, signal processing, machine Learning for communications, etc.
 - **Language**: English (fluent), Chinese (native)
 
-# 💼 Services
-- *2024.09 — Present*, **Teaching Assistant** for *Mobile Communication Integrated Circuit Seminar*, Southeast University
-- *2023.12*, **Reviewer** for *IEEE International Symposium on Circuits and Systems (ISCAS)*
-
-<!-- # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
+# 🔥 News
+- *2024.04*: &nbsp;🎉🎉 The paper entitled "SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding" is accepted by **IEEE Communications Letters (CL)**.
 
 <!-- footer -->
 ---
