@@ -48,10 +48,12 @@ SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Deco
 
   </div>
 </div>
-<div class='paper-box-image'>
-  <div>
-    <div class="badge">ASICON 2023</div>
-    <img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%">
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">ASICON 2023</div>
+      <img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%">
+    </div>
   </div>
   <div class='paper-box-text' markdown="1">
 
