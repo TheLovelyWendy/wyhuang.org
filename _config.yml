@@ -91,6 +91,7 @@ exclude:
   - package.json
   - tmp
   - vendor
+  - run_server.sh
 keep_files:
   - .git
   - .svn

@@ -29,7 +29,20 @@ researching in wireless communications and signal processing.
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ASICON 2023</div><img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%"></div></div>
+<div class='paper-box'>
+<div class='paper-box-image'><div><div class="badge">CL 2025</div><img src='images/cl25.jpg' alt="CL 2025 Summary" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding
+
+**Wenyu Huang**, Wenyue Zhou, Yutai Sun, Wuqiong Zhao, Zeqiong Tan, Yongming Huang, Xiaohu You, Chuan Zhang
+
+*IEEE Communications Letters*
+
+<p>(accepted)</p>
+
+</div>
+<div class='paper-box-image'><div><div class="badge">ASICON 2023</div><img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Low-Complexity GAI-BP Detection for MIMO Systems with Threshold-Updating Strategy](https://ieeexplore.ieee.org/document/10395977)
@@ -38,8 +51,7 @@ researching in wireless communications and signal processing.
 
 *2023 15th IEEE International Conference on ASIC*
 
-<p>
-(Oral Presentation, <span style="color: red">Excellent Student paper Award</span>)</p>
+<p>(Oral Presentation, <span style="color: red">Excellent Student paper Award</span>)</p>
 
 [[IEEE Xplore](https://ieeexplore.ieee.org/document/10395977)]
 [[PDF](/papers/TU-GAI-BP_asicon23.pdf)]
