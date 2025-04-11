@@ -30,8 +30,13 @@ researching in wireless communications and signal processing.
 # 📝 Publications 
 
 <div class='paper-box'>
-<div class='paper-box-image'><div><div class="badge">CL 2025</div><img src='images/cl25.jpg' alt="CL 2025 Summary" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">CL 2025</div>
+      <img src='images/cl25.jpg' alt="CL 2025 Summary" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
 
 SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding
 
@@ -41,9 +46,13 @@ SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Deco
 
 <p>(accepted)</p>
 
+  </div>
 </div>
-<div class='paper-box-image'><div><div class="badge">ASICON 2023</div><img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<div class='paper-box-image'>
+  <div>
+    <div class="badge">ASICON 2023</div><img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%"></div>
+  </div>
+  <div class='paper-box-text' markdown="1">
 
 [Low-Complexity GAI-BP Detection for MIMO Systems with Threshold-Updating Strategy](https://ieeexplore.ieee.org/document/10395977)
 
@@ -58,7 +67,7 @@ SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Deco
 [[DOI](https://doi.org/10.1109/ASICON58565.2023.10395977)]
 
 > The proposed TU-GAI-BP detector incorporating a threshold-updating strategy and layered architecture, achieving substantial complexity reductions while preserving high MIMO system performance.
-</div>
+  </div>
 </div>
 
 # 🎖 Honors and Awards
