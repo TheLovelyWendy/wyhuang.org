@@ -50,7 +50,8 @@ SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Deco
 </div>
 <div class='paper-box-image'>
   <div>
-    <div class="badge">ASICON 2023</div><img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%"></div>
+    <div class="badge">ASICON 2023</div>
+    <img src='images/asicon23.jpg' alt="ASICON 2023 Summary" width="100%">
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -67,6 +68,7 @@ SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Deco
 [[DOI](https://doi.org/10.1109/ASICON58565.2023.10395977)]
 
 > The proposed TU-GAI-BP detector incorporating a threshold-updating strategy and layered architecture, achieving substantial complexity reductions while preserving high MIMO system performance.
+
   </div>
 </div>
 
