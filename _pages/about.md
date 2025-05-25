@@ -10,12 +10,10 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a PhD student at the National Mobile Communication Research Laboratory,
-[Southeast University](https://www.seu.edu.cn/english/), China,
-researching in wireless communications and signal processing.
+👋 Hi, I'm Wenyu Huang.
 
 # 📖 Education
-- *2024.09 — now*, PhD Student in Information and Communication Engineering, **Southeast University**, China
+- *2024.09 — 2025.05*, PhD Student in Information and Communication Engineering, **Southeast University**, China
 - *2020.09 — 2024.06*, Bachelor of Engineering (with honors) in Information Engineering, **Southeast University**, China
   - **Selected Courses**: Signals and Systems, Digital Signal Processing, CAD of Integrated Circuits, Digital Circuit and System, Electromagnetic Fields and Waves, Digital Communication, Communication Electronic Circuits, etc.
   - **Outstanding Graduate of Southeast University**
@@ -38,13 +36,17 @@ researching in wireless communications and signal processing.
   </div>
   <div class='paper-box-text' markdown="1">
 
-SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding
+[SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding](https://ieeexplore.ieee.org/document/11007208)
 
 **Wenyu Huang**, Wenyue Zhou, Yutai Sun, Wuqiong Zhao, Zeqiong Tan, Yongming Huang, Xiaohu You, Chuan Zhang
 
 *IEEE Communications Letters*
 
-<p>(accepted)</p>
+<p>(early access)</p>
+
+[[IEEE Xplore](https://ieeexplore.ieee.org/document/11007208)]
+[[PDF](/papers/SHINE_cl25.pdf)]
+[[DOI](https://doi.org/10.1109/LCOMM.2025.3561223)]
 
   </div>
 </div>
