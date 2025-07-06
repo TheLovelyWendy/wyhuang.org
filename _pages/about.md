@@ -13,7 +13,7 @@ redirect_from:
 👋 Hi, I'm Wenyu Huang, an incoming PhD student at [UC San Diego](https://ucsd.edu)!
 
 # 📖 Education
-- *2025.09 - Future*, Incoming PhD Student in Electrical and Computer Engineering, **University of California San Diego (UCSD)**, La Jolla, CA, United States
+- *2025.09 — Future*, Incoming PhD Student in Electrical and Computer Engineering, **University of California San Diego (UCSD)**, La Jolla, CA, United States
 - *2024.09 — 2025.05*, PhD Student in Information and Communication Engineering, **Southeast University**, Nanjing, China
 - *2020.09 — 2024.06*, Bachelor of Engineering (with honors) in Information Engineering, **Southeast University**, Nanjing, China
   - **Outstanding Graduate of Southeast University**
