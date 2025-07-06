@@ -10,16 +10,17 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-👋 Hi, I'm Wenyu Huang.
+👋 Hi, I'm Wenyu Huang, an incoming PhD student at [UC San Diego](https://ucsd.edu)!
 
 # 📖 Education
-- *2024.09 — 2025.05*, PhD Student in Information and Communication Engineering, **Southeast University**, China
-- *2020.09 — 2024.06*, Bachelor of Engineering (with honors) in Information Engineering, **Southeast University**, China
-  - **Selected Courses**: Signals and Systems, Digital Signal Processing, CAD of Integrated Circuits, Digital Circuit and System, Electromagnetic Fields and Waves, Digital Communication, Communication Electronic Circuits, etc.
+- *2025.09 - Future*, Incoming PhD Student in Electrical and Computer Engineering, **University of California San Diego (UCSD)**, La Jolla, CA, United States
+- *2024.09 — 2025.05*, PhD Student in Information and Communication Engineering, **Southeast University**, Nanjing, China
+- *2020.09 — 2024.06*, Bachelor of Engineering (with honors) in Information Engineering, **Southeast University**, Nanjing, China
   - **Outstanding Graduate of Southeast University**
   - **Thesis**: *Ultra-Reliable Detection and Decoding for B5G/6G Cell-Free Massive MIMO* (in Chinese)
 
 # 🔬 Research
+- Integrated Sensing and Communication (ISAC)
 - Heuristic Joint Detection and Decoding Optimization for MIMO-NBLDPC Systems
 - Low-Complexity MIMO Detection Design
 - 5G/6G Baseband Algorithm Research and Implementation 
@@ -42,7 +43,7 @@ redirect_from:
 
 *IEEE Communications Letters*
 
-<p>(early access)</p>
+<p>(Volume 29 , Issue 7)</p>
 
 [[IEEE Xplore](https://ieeexplore.ieee.org/document/11007208)]
 [[PDF](/papers/SHINE_cl25.pdf)]
@@ -85,8 +86,9 @@ redirect_from:
 - **Language**: English (fluent), Chinese (native)
 
 # 🔥 News
+- *2025.09*: &nbsp;🎉🎉 I will start my PhD journey at **UC San Diego**!
 - *2025.04*: &nbsp;🎉🎉 The paper entitled "SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding" is accepted by **IEEE Communications Letters (CL)**.
 
 <!-- footer -->
 ---
-<p style="text-align: center; font-size: small; margin-bottom: 1rem">©️ 2024—2025 Wenyu Huang</p>
+<p style="text-align: center; font-size: small; margin-bottom: 1rem">© 2024—2025 Wenyu Huang</p>
