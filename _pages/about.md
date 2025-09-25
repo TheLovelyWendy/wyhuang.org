@@ -10,10 +10,10 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-👋 Hi, I'm Wenyu Huang, an incoming PhD student at [UC San Diego](https://ucsd.edu)!
+👋 Hi, I'm Wenyu Huang, a PhD student at [UC San Diego](https://ucsd.edu)!
 
 # 📖 Education
-- *2025.09 — Future*, Incoming PhD Student in Electrical and Computer Engineering, **University of California San Diego (UCSD)**, La Jolla, CA, United States
+- *2025.09 — Future*, PhD Student in Electrical and Computer Engineering, **University of California San Diego (UCSD)**, La Jolla, CA, United States
 - *2024.09 — 2025.05*, PhD Student in Information and Communication Engineering, **Southeast University**, Nanjing, China
 - *2020.09 — 2024.06*, Bachelor of Engineering (with honors) in Information Engineering, **Southeast University**, Nanjing, China
   - **Outstanding Graduate of Southeast University**
@@ -86,7 +86,7 @@ redirect_from:
 - **Language**: English (fluent), Chinese (native)
 
 # 🔥 News
-- *2025.09*: &nbsp;🎉🎉 I will start my PhD journey at **UC San Diego**!
+- *2025.09*: &nbsp;🎉🎉 I have started my PhD journey at **UC San Diego**!
 - *2025.04*: &nbsp;🎉🎉 The paper entitled "SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding" is accepted by **IEEE Communications Letters (CL)**.
 
 <!-- footer -->
