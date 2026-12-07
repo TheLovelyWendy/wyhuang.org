@@ -25,10 +25,10 @@
   <nav class="wrap nav">
     <a class="brand" href="#top">Wenyu Huang</a>
     <ul>
+      <li><a href="#publications">Publications</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#news">News</a></li>
       <li><a href="#talks">Talks</a></li>
-      <li><a href="#publications">Publications</a></li>
       <li><a href="#background">Background</a></li>
     </ul>
   </nav>
@@ -41,11 +41,12 @@
     <div class="hero-text">
       <p class="eyebrow">PhD student · UC San Diego</p>
       <h1>Wenyu Huang</h1>
-      <p class="lead">I study how wireless networks can sense the world with the signals they already send.</p>
+      <p class="lead">I study wireless networks that can both sense and communicate.</p>
       <p>I am a PhD student in Electrical and Computer Engineering at UC San Diego, advised by
         <a href="https://jacobsschool.ucsd.edu/people/profile/nuria-gonzalez-prelcic">Prof. Nuria González-Prelcic</a> in the Wireless Sensing and
-        Communications Lab (WiSeCom). I am a Centaur Graduate Fellow. My work covers integrated sensing and communication
-        (ISAC), wireless signal processing and machine learning for wireless.</p>
+        Communications Lab (WiSeCom).</p>
+      <p>My research interests include integrated sensing and communication (ISAC), wireless signal processing and
+        machine learning for wireless.</p>
       <ul class="links">
         <li><a class="btn primary" href="mailto:wenyuhuang@ucsd.edu">Email</a></li>
         <li><a class="btn" href="https://scholar.google.com/citations?user=Y1bUek0AAAAJ">Google Scholar</a></li>
@@ -67,22 +68,72 @@
     </div>
   </section>
 
+  <!-- Publications -->
+  <section id="publications" class="section wrap">
+    <div class="section-head">
+      <span class="num">01</span>
+      <h2>Publications</h2>
+    </div>
+
+    <div class="pubs">
+      <h3 class="year">2026</h3>
+      <div class="pub">
+        <p class="pub-title">Geometry-Informed Neural Network for Pilot-Limited Channel Estimation via Sensing from Uplink Traffic</p>
+        <p class="pub-authors"><b>Wenyu Huang</b>, Alireza Javid, Nuria González-Prelcic</p>
+        <p class="pub-venue">Preprint, submitted to the IEEE</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2610.08992">arXiv</a></p>
+      </div>
+      <div class="pub">
+        <p class="pub-title">Physics-Informed Learning for Sensing-Assisted Channel Prediction in Massive MIMO Systems</p>
+        <p class="pub-authors"><b>Wenyu Huang</b>, Alireza Javid, Nuria González-Prelcic</p>
+        <p class="pub-venue">Asilomar Conference on Signals, Systems, and Computers <span class="flag">Invited</span></p>
+      </div>
+      <div class="pub">
+        <p class="pub-title">Fuse-then-Detect for Passive UAV Localization Using Multi-UE 5G Uplink Signals</p>
+        <p class="pub-authors"><b>Wenyu Huang</b>, Nuria González-Prelcic, Vishnu Ratnam, Murat Bayraktar, Charlie Jianzhong Zhang</p>
+        <p class="pub-venue">IEEE Conference on Integrated Sensing and Communication (ISAC) <span class="flag">Oral</span></p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2607.11955">arXiv</a></p>
+      </div>
+      <div class="pub">
+        <p class="pub-title">SCOPE: Sidelobe-Controlled Off-grid Profile Estimation for Multiband Multistatic Target Localization in Upper Mid-Band ISAC Systems</p>
+        <p class="pub-authors"><b>Wenyu Huang</b>, Nuria González-Prelcic</p>
+        <p class="pub-venue">IEEE Workshop on Signal Processing Advances in Wireless Communications (SPAWC)</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2607.10549">arXiv</a></p>
+      </div>
+
+      <h3 class="year">2025</h3>
+      <div class="pub">
+        <p class="pub-title">SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding</p>
+        <p class="pub-authors"><b>Wenyu Huang</b>*, Wenyue Zhou*, Yutai Sun, Wuqiong Zhao, Zeqiong Tan, Yongming Huang, Xiaohu You, Chuan Zhang</p>
+        <p class="pub-venue">IEEE Communications Letters, vol. 29, no. 7 <span class="muted">(*equal contribution)</span></p>
+        <p class="pub-links"><a href="https://ieeexplore.ieee.org/document/11007208">IEEE Xplore</a><a href="papers/SHINE_cl25.pdf">PDF</a><a href="https://doi.org/10.1109/LCOMM.2025.3561223">DOI</a></p>
+      </div>
+
+      <h3 class="year">2023</h3>
+      <div class="pub">
+        <p class="pub-title">Low-Complexity GAI-BP Detection for MIMO Systems with Threshold-Updating Strategy</p>
+        <p class="pub-authors"><b>Wenyu Huang</b>, Yifan Shi, Wenyu Zhou, Jiaqian Ling, Xiaohu You, Chuan Zhang</p>
+        <p class="pub-venue">IEEE International Conference on ASIC (ASICON) <span class="flag">Oral</span> <span class="flag award">Excellent Student Paper Award</span></p>
+        <p class="pub-links"><a href="https://ieeexplore.ieee.org/document/10395977">IEEE Xplore</a><a href="papers/TU-GAI-BP_asicon23.pdf">PDF</a><a href="https://doi.org/10.1109/ASICON58565.2023.10395977">DOI</a></p>
+      </div>
+    </div>
+  </section>
+
   <!-- Research -->
   <section id="research" class="section wrap">
     <div class="section-head">
-      <span class="num">01</span>
+      <span class="num">02</span>
       <h2>Research</h2>
     </div>
     <div class="intro">
-      <p>Phones send pilots all the time. Base stations serve many users and use carriers in several bands.
-        I turn these signals into sensing, with no new waveform and no new hardware. Then I use what the network
-        senses to make communication cheaper.</p>
-      <p>I like to start from the physics and stay close to the standard. I use learning where the physics is
-        too complex to model by hand.</p>
+      <p>I am interested in how wireless networks can sense the world around them, and how that knowledge can make
+        communication better. My work covers target detection and localization, multiband and multistatic sensing,
+        and channel estimation.</p>
+      <p>I like methods that start from physics and work in real systems. I use learning where it helps.</p>
     </div>
     <ul class="tags">
-      <li>ISAC</li><li>Uplink sensing</li><li>Multistatic sensing</li><li>FR3 upper mid-band</li>
-      <li>Channel estimation</li><li>Synchronization</li><li>Model-based deep learning</li>
+      <li>ISAC</li><li>Wireless sensing</li><li>Localization</li><li>Multiband and multistatic sensing</li>
+      <li>Channel estimation</li><li>Synchronization</li><li>Machine learning for wireless</li>
     </ul>
 
     <div class="cards">
@@ -131,7 +182,7 @@
   <!-- News -->
   <section id="news" class="section wrap">
     <div class="section-head">
-      <span class="num">02</span>
+      <span class="num">03</span>
       <h2>News</h2>
     </div>
     <ol class="news">
@@ -139,7 +190,7 @@
       <li><time>Oct 2026</time><span>Presented our invited paper on physics-informed channel prediction at Asilomar 2026.</span></li>
       <li><time>Oct 2026</time><span>New preprint on <a href="https://arxiv.org/abs/2610.08992">channel estimation from uplink traffic</a>.</span></li>
       <li><time>Jul 2026</time><span>Two papers accepted, one at <a href="https://arxiv.org/abs/2607.10549">IEEE SPAWC 2026</a> and one at <a href="https://arxiv.org/abs/2607.11955">IEEE ISAC 2026</a>.</span></li>
-      <li><time>Sep 2025</time><span>Started my PhD at UC San Diego with the Centaur Graduate Fellowship.</span></li>
+      <li><time>Sep 2025</time><span>Started my PhD at UC San Diego and joined the WiSeCom Lab.</span></li>
       <li><time>Apr 2025</time><span><a href="https://ieeexplore.ieee.org/document/11007208">SHINE</a> accepted by IEEE Communications Letters.</span></li>
     </ol>
   </section>
@@ -147,7 +198,7 @@
   <!-- Talks -->
   <section id="talks" class="section wrap">
     <div class="section-head">
-      <span class="num">03</span>
+      <span class="num">04</span>
       <h2>Talks</h2>
     </div>
     <div class="talks">
@@ -170,57 +221,6 @@
     </div>
   </section>
 
-  <!-- Publications -->
-  <section id="publications" class="section wrap">
-    <div class="section-head">
-      <span class="num">04</span>
-      <h2>Publications</h2>
-    </div>
-
-    <div class="pubs">
-      <h3 class="year">2026</h3>
-      <div class="pub">
-        <p class="pub-title">Geometry-Informed Neural Network for Pilot-Limited Channel Estimation via Sensing from Uplink Traffic</p>
-        <p class="pub-authors"><b>Wenyu Huang</b>, Alireza Javid, Nuria González-Prelcic</p>
-        <p class="pub-venue">Preprint, submitted to the IEEE</p>
-        <p class="pub-links"><a href="https://arxiv.org/abs/2610.08992">arXiv</a></p>
-      </div>
-      <div class="pub">
-        <p class="pub-title">Physics-Informed Learning for Sensing-Assisted Channel Prediction in Massive MIMO Systems</p>
-        <p class="pub-authors"><b>Wenyu Huang</b>, Alireza Javid, Nuria González-Prelcic</p>
-        <p class="pub-venue">Asilomar Conference on Signals, Systems, and Computers <span class="flag">Invited</span></p>
-      </div>
-      <div class="pub">
-        <p class="pub-title">Fuse-then-Detect for Passive UAV Localization Using Multi-UE 5G Uplink Signals</p>
-        <p class="pub-authors"><b>Wenyu Huang</b>, Nuria González-Prelcic, Vishnu Ratnam, Murat Bayraktar, Charlie Jianzhong Zhang</p>
-        <p class="pub-venue">IEEE Conference on Integrated Sensing and Communication (ISAC) <span class="flag">Oral</span></p>
-        <p class="pub-links"><a href="https://arxiv.org/abs/2607.11955">arXiv</a></p>
-      </div>
-      <div class="pub">
-        <p class="pub-title">SCOPE: Sidelobe-Controlled Off-grid Profile Estimation for Multiband Multistatic Target Localization in Upper Mid-Band ISAC Systems</p>
-        <p class="pub-authors"><b>Wenyu Huang</b>, Nuria González-Prelcic</p>
-        <p class="pub-venue">IEEE Workshop on Signal Processing Advances in Wireless Communications (SPAWC)</p>
-        <p class="pub-links"><a href="https://arxiv.org/abs/2607.10549">arXiv</a></p>
-      </div>
-
-      <h3 class="year">2025</h3>
-      <div class="pub">
-        <p class="pub-title">SHINE: Symbol-based Heuristic Iterative NB-LDPC Coded MIMO BP Detection and Decoding</p>
-        <p class="pub-authors"><b>Wenyu Huang</b>*, Wenyue Zhou*, Yutai Sun, Wuqiong Zhao, Zeqiong Tan, Yongming Huang, Xiaohu You, Chuan Zhang</p>
-        <p class="pub-venue">IEEE Communications Letters, vol. 29, no. 7 <span class="muted">(*equal contribution)</span></p>
-        <p class="pub-links"><a href="https://ieeexplore.ieee.org/document/11007208">IEEE Xplore</a><a href="papers/SHINE_cl25.pdf">PDF</a><a href="https://doi.org/10.1109/LCOMM.2025.3561223">DOI</a></p>
-      </div>
-
-      <h3 class="year">2023</h3>
-      <div class="pub">
-        <p class="pub-title">Low-Complexity GAI-BP Detection for MIMO Systems with Threshold-Updating Strategy</p>
-        <p class="pub-authors"><b>Wenyu Huang</b>, Yifan Shi, Wenyu Zhou, Jiaqian Ling, Xiaohu You, Chuan Zhang</p>
-        <p class="pub-venue">IEEE International Conference on ASIC (ASICON) <span class="flag">Oral</span> <span class="flag award">Excellent Student Paper Award</span></p>
-        <p class="pub-links"><a href="https://ieeexplore.ieee.org/document/10395977">IEEE Xplore</a><a href="papers/TU-GAI-BP_asicon23.pdf">PDF</a><a href="https://doi.org/10.1109/ASICON58565.2023.10395977">DOI</a></p>
-      </div>
-    </div>
-  </section>
-
   <!-- Background -->
   <section id="background" class="section wrap">
     <div class="section-head">
@@ -232,7 +232,6 @@
         <h3 class="small-head">Education</h3>
         <ul class="timeline">
           <li><time>2025 to now</time><div><b>UC San Diego</b><br>PhD, Electrical and Computer Engineering</div></li>
-          <li><time>2024 to 2025</time><div><b>Southeast University</b><br>PhD study, Information and Communication Engineering</div></li>
           <li><time>2020 to 2024</time><div><b>Southeast University</b><br>B.Eng. with honors, Information Engineering</div></li>
         </ul>
       </div>
