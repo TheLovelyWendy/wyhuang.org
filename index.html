@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207">
+<link rel="stylesheet" href="style.css?v=20261207b">
 </head>
 <body>
 
@@ -27,6 +27,7 @@
     <ul>
       <li><a href="#research">Research</a></li>
       <li><a href="#news">News</a></li>
+      <li><a href="#talks">Talks</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#background">Background</a></li>
     </ul>
@@ -118,6 +119,7 @@
           <p>Uplink data from many users shows where the signal paths in a cell come from. TRACE learns this
             geometry from routine traffic and uses it as a prior when pilots are few. With 8 pilots it beats the
             best existing priors by more than 3 dB.</p>
+          <p class="note">A follow-up on channel prediction was an invited paper at Asilomar 2026.</p>
           <p class="card-links"><a href="https://arxiv.org/abs/2610.08992">Paper</a></p>
         </div>
       </article>
@@ -133,7 +135,8 @@
       <h2>News</h2>
     </div>
     <ol class="news">
-      <li><time>Nov 2026</time><span>Gave an oral talk on sensing drones from 5G uplink at IEEE ISAC 2026.</span></li>
+      <li><time>Nov 2026</time><span>Gave an oral talk on sensing drones from 5G uplink at IEEE ISAC 2026 in Lisbon.</span></li>
+      <li><time>Oct 2026</time><span>Presented our invited paper on physics-informed channel prediction at Asilomar 2026.</span></li>
       <li><time>Oct 2026</time><span>New preprint on <a href="https://arxiv.org/abs/2610.08992">channel estimation from uplink traffic</a>.</span></li>
       <li><time>Jul 2026</time><span>Two papers accepted, one at <a href="https://arxiv.org/abs/2607.10549">IEEE SPAWC 2026</a> and one at <a href="https://arxiv.org/abs/2607.11955">IEEE ISAC 2026</a>.</span></li>
       <li><time>Sep 2025</time><span>Started my PhD at UC San Diego with the Centaur Graduate Fellowship.</span></li>
@@ -141,10 +144,36 @@
     </ol>
   </section>
 
+  <!-- Talks -->
+  <section id="talks" class="section wrap">
+    <div class="section-head">
+      <span class="num">03</span>
+      <h2>Talks</h2>
+    </div>
+    <div class="talks">
+      <figure class="talk">
+        <img src="images/talk_isac26.jpg" alt="Wenyu Huang next to the title slide of her talk at IEEE ISAC 2026 in Lisbon" loading="lazy" width="1400" height="933">
+        <figcaption>
+          <p class="venue">IEEE ISAC 2026 · Lisbon, Portugal</p>
+          <h3>Fuse-then-Detect for Passive UAV Localization Using Multi-UE 5G Uplink Signals</h3>
+          <p class="muted">Oral presentation, November 2026</p>
+        </figcaption>
+      </figure>
+      <figure class="talk">
+        <img src="images/talk_asilomar26.jpg" alt="Wenyu Huang presenting at the Asilomar Conference on Signals, Systems, and Computers" loading="lazy" width="1080" height="720">
+        <figcaption>
+          <p class="venue">Asilomar 2026 · Pacific Grove, California</p>
+          <h3>Physics-Informed Learning for Sensing-Assisted Channel Prediction in Massive MIMO Systems</h3>
+          <p class="muted">Invited paper, October 2026</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- Publications -->
   <section id="publications" class="section wrap">
     <div class="section-head">
-      <span class="num">03</span>
+      <span class="num">04</span>
       <h2>Publications</h2>
     </div>
 
@@ -155,6 +184,11 @@
         <p class="pub-authors"><b>Wenyu Huang</b>, Alireza Javid, Nuria González-Prelcic</p>
         <p class="pub-venue">Preprint, submitted to the IEEE</p>
         <p class="pub-links"><a href="https://arxiv.org/abs/2610.08992">arXiv</a></p>
+      </div>
+      <div class="pub">
+        <p class="pub-title">Physics-Informed Learning for Sensing-Assisted Channel Prediction in Massive MIMO Systems</p>
+        <p class="pub-authors"><b>Wenyu Huang</b>, Alireza Javid, Nuria González-Prelcic</p>
+        <p class="pub-venue">Asilomar Conference on Signals, Systems, and Computers <span class="flag">Invited</span></p>
       </div>
       <div class="pub">
         <p class="pub-title">Fuse-then-Detect for Passive UAV Localization Using Multi-UE 5G Uplink Signals</p>
@@ -190,7 +224,7 @@
   <!-- Background -->
   <section id="background" class="section wrap">
     <div class="section-head">
-      <span class="num">04</span>
+      <span class="num">05</span>
       <h2>Background</h2>
     </div>
     <div class="two-col">
