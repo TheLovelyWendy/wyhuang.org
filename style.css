@@ -136,6 +136,7 @@ h3 { margin: 0; }
 .note { font-size: 13.5px; color: var(--muted); font-style: italic; }
 .card-links { margin-top: auto; margin-bottom: 0; }
 .card-links a { font-weight: 600; font-size: 15px; }
+.card-links a + a { margin-left: 18px; }
 .card-links a::after { content: " →"; }
 .earlier { margin-top: 28px; color: var(--muted); font-size: 15.5px; }
 
